@@ -1,0 +1,8 @@
+{
+  "versionCode": 11,
+  "versionName": "2.5.1",
+  "changelog": "• Стабильная база для автообновлений\n• Все следующие релизы будут приходить прямо в приложение",
+  "apkUrl": "https://github.com/RaspisanieAK/ak-schedule-releases/releases/latest/download/app-release.apk",
+  "sha256": "",
+  "force": false
+}
